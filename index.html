@@ -1,0 +1,52 @@
+<!DOCTYPE html> <!-- Declares this as an HTML5 document -->
+<html lang="en"> <!-- Sets the language of the document to English -->
+<head>
+  <meta charset="UTF-8"> <!-- Defines the character encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page responsive on all devices -->
+  <title>Week 4 Assignment - Responsive Design</title> <!-- Title shown in the browser tab -->
+  <link rel="stylesheet" href="style.css"> <!-- Links the external CSS file -->
+</head>
+<body>
+  <!-- ================= Header Section ================= -->
+  <header> <!-- Header section containing site title and navigation -->
+    <h1>My Responsive Webpage</h1> <!-- Website title -->
+    <nav> <!-- Navigation menu -->
+      <ul class="nav-links"> <!-- Unordered list for navigation links -->
+        <li><a href="#">Home</a></li> <!-- Navigation link to Home -->
+        <li><a href="#">About</a></li> <!-- Navigation link to About -->
+        <li><a href="#">Services</a></li> <!-- Navigation link to Services -->
+        <li><a href="#">Contact</a></li> <!-- Navigation link to Contact -->
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================ Main Content Section ================ -->
+  <main class="grid-container"> <!-- Main content area using Grid -->
+    <section class="content"> <!-- Content section -->
+      <h2>Welcome</h2> <!-- Heading for content -->
+      <p>
+        This is a responsive layout created using CSS Grid and Flexbox.
+        Resize your browser to see how the design adapts across devices.
+      </p> <!-- Description text -->
+
+      <!-- ====== Flexbox Example: Card Section ====== -->
+      <div class="card-container"> <!-- Container for cards using Flexbox -->
+        <div class="card">Card 1</div> <!-- First card -->
+        <div class="card">Card 2</div> <!-- Second card -->
+        <div class="card">Card 3</div> <!-- Third card -->
+      </div>
+    </section>
+
+    <!-- Sidebar Section -->
+    <aside class="sidebar"> <!-- Sidebar area -->
+      <h3>Sidebar</h3> <!-- Sidebar heading -->
+      <p>Useful links and additional content go here.</p> <!-- Sidebar text -->
+    </aside>
+  </main>
+
+  <!-- ================= Footer Section ================= -->
+  <footer> <!-- Footer area -->
+    <p>&copy; 2025 My Responsive Webpage | Designed with Flexbox & Grid</p> <!-- Footer text -->
+  </footer>
+</body>
+</html>

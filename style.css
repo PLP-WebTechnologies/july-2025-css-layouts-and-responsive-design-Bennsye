@@ -1,0 +1,124 @@
+/* ===========================
+   Global Styles
+=========================== */
+* {
+  margin: 0; /* Removes default margins */
+  padding: 0; /* Removes default padding */
+  box-sizing: border-box; /* Includes padding and border in total element size */
+}
+
+body {
+  font-family: Arial, sans-serif; /* Sets font family */
+  line-height: 1.6; /* Improves text readability */
+  color: #333; /* Sets default text color */
+}
+
+/* ===========================
+   Header with Flexbox
+=========================== */
+header {
+  background: #1e3a8a; /* Dark blue background */
+  color: white; /* White text color */
+  padding: 1rem; /* Space inside the header */
+  display: flex; /* Flexbox layout */
+  justify-content: space-between; /* Space between title and nav */
+  align-items: center; /* Vertically center items */
+}
+
+header h1 {
+  font-size: 1.5rem; /* Header title size */
+}
+
+.nav-links {
+  list-style: none; /* Remove bullet points */
+  display: flex; /* Display links in a row */
+  gap: 1rem; /* Space between links */
+}
+
+.nav-links a {
+  color: white; /* White link text */
+  text-decoration: none; /* Remove underline */
+}
+
+/* ===========================
+   Grid Layout for Main Content
+=========================== */
+.grid-container {
+  display: grid; /* Use grid layout */
+  grid-template-columns: 2fr 1fr; /* Content takes 2 parts, sidebar 1 part */
+  gap: 1.5rem; /* Space between grid columns */
+  padding: 1.5rem; /* Space around content */
+}
+
+.content {
+  background: #f9fafb; /* Light gray background */
+  padding: 1rem; /* Inner spacing */
+  border-radius: 8px; /* Rounded corners */
+}
+
+.sidebar {
+  background: #e5e7eb; /* Slightly darker gray background */
+  padding: 1rem; /* Inner spacing */
+  border-radius: 8px; /* Rounded corners */
+}
+
+/* ===========================
+   Flexbox Cards Section
+=========================== */
+.card-container {
+  display: flex; /* Flexbox layout for cards */
+  gap: 1rem; /* Space between cards */
+  margin-top: 1rem; /* Space above cards */
+  flex-wrap: wrap; /* Allow cards to wrap on smaller screens */
+}
+
+.card {
+  flex: 1 1 200px; /* Flexible width, min 200px */
+  background: #dbeafe; /* Light blue background */
+  padding: 1rem; /* Inner spacing */
+  border-radius: 6px; /* Rounded corners */
+  text-align: center; /* Center card text */
+}
+
+/* ===========================
+   Footer
+=========================== */
+footer {
+  background: #1e3a8a; /* Dark blue background */
+  color: white; /* White text */
+  text-align: center; /* Center text */
+  padding: 1rem; /* Inner spacing */
+  margin-top: 2rem; /* Space above footer */
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Tablets (max-width 768px) */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* Stack content and sidebar */
+  }
+
+  header {
+    flex-direction: column; /* Stack header items vertically */
+    text-align: center; /* Center align text */
+  }
+
+  .nav-links {
+    flex-direction: column; /* Stack nav links vertically */
+    gap: 0.5rem; /* Reduce spacing between links */
+  }
+}
+
+/* Mobile (max-width 480px) */
+@media (max-width: 480px) {
+  body {
+    font-size: 0.9rem; /* Slightly smaller text for mobile */
+  }
+
+  .card {
+    flex: 1 1 100%; /* Cards take full width on mobile */
+  }
+}
